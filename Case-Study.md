@@ -29,7 +29,9 @@ In order hand if all tools are using a datagraph instead of specific data struct
 Example with the meeting note taking tool
 
 e1 → is a → meeting event
+
 n1 → is a → note
+
 n1 → concerns → e1
 
 (n1 a stored note, concern a meeting e1)
@@ -41,6 +43,7 @@ Then the "star tool" can add new concept in the datagraph
 An then you can "star" any concept in the datagraph
 
 n1 → is starred In → my starred collection
+
 e2 → is starred In → my starred collection
 
 ...
@@ -49,8 +52,8 @@ This way it's is very simple to make new code and data benefit from previous cod
 
 Also in order to take full advantage  ontologic approach the 4 old software could have been defined this way
 
-A meeting note taking tool : Allow to take note attach to to ANY concept
-A picture to event tool : You can select some picture you own and assign them to ANY concept
-A sketch tool : Allowing to quickly draw some sketches and save them and assign them to ANY concept
-A travel diary tool : Allowing to pin location to ANY concept
+**A meeting note taking tool : **Allow to take note attach to to ANY concept
+**A picture to event tool :** You can select some picture you own and assign them to ANY concept
+**A sketch tool :** Allowing to quickly draw some sketches and save them and assign them to ANY concept
+**A travel diary tool :** Allowing to pin location to ANY concept
 
