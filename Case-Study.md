@@ -14,6 +14,7 @@ For example :
 
 **A travel diary tool :** Allowing to pin location you traveled and join a picture of a local monument
 
+
 Assuming these 4 little software are working fine. They might have been done in different programming language.
 
 Each of those program are using different tables in a local database (silos)
@@ -55,7 +56,7 @@ This way it's is very simple to make new code and data benefit from previous cod
 
 Also in order to take full advantage  ontologic approach the 4 old software could have been defined this way
 
-**A meeting note taking tool : **Allow to take note attach to to ANY concept
+**A meeting note taking tool :** Allows to take note attach to to ANY concept
 
 **A picture to event tool :** You can select some picture you own and assign them to ANY concept
 
