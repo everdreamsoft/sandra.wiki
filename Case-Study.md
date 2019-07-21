@@ -6,10 +6,13 @@ Imagine you are a programmer over the course of the years you programmed several
 
 For example :
 
-A meeting note taking tool : Every time you meet someone you take some notes and you join those notes to a contact from your contact book
-A picture to event tool : You can select some picture you own and assign them to a specific event for example "My travel to Dubai"
-A sketch tool : Allowing to quickly draw some sketches and save them
-A travel diary tool : Allowing to pin location you traveled and join a picture of a local monument
+**A meeting note taking tool :** Every time you meet someone you take some notes and you join those notes to a contact from your contact book
+
+**A picture to event tool :** You can select some picture you own and assign them to a specific event for example "My travel to Dubai"
+
+**A sketch tool :** Allowing to quickly draw some sketches and save them
+
+**A travel diary tool :** Allowing to pin location you traveled and join a picture of a local monument
 
 Assuming these 4 little software are working fine. They might have been done in different programming language.
 
@@ -53,7 +56,10 @@ This way it's is very simple to make new code and data benefit from previous cod
 Also in order to take full advantage  ontologic approach the 4 old software could have been defined this way
 
 **A meeting note taking tool : **Allow to take note attach to to ANY concept
+
 **A picture to event tool :** You can select some picture you own and assign them to ANY concept
+
 **A sketch tool :** Allowing to quickly draw some sketches and save them and assign them to ANY concept
+
 **A travel diary tool :** Allowing to pin location to ANY concept
 
